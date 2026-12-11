@@ -8,7 +8,8 @@ inputs:
     options:
       - '20.x'
       - '22.x'
-    default: '22.x'
+      - '24.x'
+    default: '24.x'
   pnpm_version:
     type: string
     description: 'Optional pnpm version override'
